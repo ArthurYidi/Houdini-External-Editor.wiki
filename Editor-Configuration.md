@@ -1,4 +1,4 @@
-$HFS### Sublime
+### Sublime
 
 [VEX Syntax](https://packagecontrol.io/packages/VEX%20Syntax)
 
