@@ -5,7 +5,7 @@
 
 **VEX**
 
-    vcc -X [surface]
+    vcc -X [context]
 
 **HScript Expressions**
 
