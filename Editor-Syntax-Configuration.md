@@ -1,8 +1,3 @@
 ### Sublime
 
 ### Vim
-
-
---------
-
-Please expand.
