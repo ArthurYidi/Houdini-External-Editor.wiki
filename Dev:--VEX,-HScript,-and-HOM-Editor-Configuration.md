@@ -1,15 +1,15 @@
 
-### VEX Contexts
+**VEX Contexts**
     vcc -X
 
-### VEX
+**VEX**
     vcc -X [surface]
 
-### HScript Expressions
+**HScript Expressions**
     echo exhelp | hbatch
 
-### HScript
+**HScript**
     echo help | hbatch
 
-### HOM
+**HOM**
     echo "print '\n'.join(dir(hou))" | hython
