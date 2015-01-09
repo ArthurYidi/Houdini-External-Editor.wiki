@@ -1,3 +1,5 @@
+Want to support your editor? [See here.](https://github.com/ArthurYidi/Houdini-External-Editor/wiki/Developers:-VEX,-HScript,-and-HOM-Editor-Configuration)
+
 ### Sublime
 
 [VEX Syntax](https://packagecontrol.io/packages/VEX%20Syntax)
