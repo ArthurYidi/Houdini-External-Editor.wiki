@@ -11,11 +11,11 @@ Mac & Linux
 
 Edit `~/.bash_profile`:
 
-    `export VISUAL=/path/to/editor`
+    export VISUAL=/path/to/editor
 
 Windows 7+
 
-    `setx VISUAL C:\path\to\editor`
+    setx VISUAL C:\path\to\editor
 
 Note: Make sure to enable `Use system setting` in `Configure External Editor`
 
@@ -53,3 +53,7 @@ TextWrangler
 Xcode
 
     /Applications/Xcode.app/Contents/MacOS/Xcode
+
+Note: If manually editing `houdini.env` make sure to quote the value. Example:
+
+    VISUAL = ""/Applications/Sublime Text 3.app/Contents/SharedSupport/bin/subl" -w"
