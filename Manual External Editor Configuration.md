@@ -1,6 +1,3 @@
-
-## Manual Configuration
-
 #### Houdini Only
 
 Go to `Edit > Configure External Editor` and follow the prompts.
