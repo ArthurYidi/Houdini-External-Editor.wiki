@@ -17,7 +17,7 @@ Windows 7+
 __Note:__ Make sure to enable `Use System Setting` in `Configure External Editor` if
 using system default configuration.
 
-### Editor Configuration Examples
+### Examples
 In `Edit > Configure External Editor` choose `Other` or `Edit Current Setting`.
 Then using the following examples to setup your editor.
 
