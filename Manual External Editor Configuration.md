@@ -8,7 +8,7 @@ Mac & Linux
 
 Edit `~/.bash_profile`:
 
-    export VISUAL=/path/to/editor
+    export VISUAL="/path/to/editor"
 
 Windows 7+
 
@@ -16,7 +16,7 @@ Windows 7+
 
 Note: Make sure to enable `Use system setting` in `Configure External Editor`
 
-### Manual Environment Variable Setup
+### Editor Configuration Examples
 In `Edit > Configure External Editor` choose `Other` or `Edit Current Setting`.
 Then using the following examples to setup your editor.
 
