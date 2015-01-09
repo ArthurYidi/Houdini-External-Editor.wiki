@@ -1,4 +1,4 @@
-Want to support your editor? [See here.](https://github.com/ArthurYidi/Houdini-External-Editor/wiki/Developers:-VEX,-HScript,-and-HOM-Editor-Configuration)
+> Want to support your editor? [See here.](https://github.com/ArthurYidi/Houdini-External-Editor/wiki/Developers:-VEX,-HScript,-and-HOM-Editor-Configuration)
 
 ### Sublime
 
