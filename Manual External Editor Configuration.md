@@ -54,6 +54,6 @@ Xcode
 
     /Applications/Xcode.app/Contents/MacOS/Xcode
 
-Note: If manually editing `houdini.env` make sure to quote the value. Example:
+__Note:__ If manually editing `houdini.env` make sure to quote the value. Example:
 
     VISUAL = ""/Applications/Sublime Text 3.app/Contents/SharedSupport/bin/subl" -w"
