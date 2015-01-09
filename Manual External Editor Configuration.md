@@ -14,7 +14,7 @@ Windows 7+
 
     setx VISUAL C:\path\to\editor
 
-Note: Make sure to enable `Use System Setting` in `Configure External Editor` if
+__Note:__ Make sure to enable `Use System Setting` in `Configure External Editor` if
 using system default configuration.
 
 ### Editor Configuration Examples
