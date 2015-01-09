@@ -4,6 +4,6 @@
 
 ### Vim
 
-Houdini comes a Vim syntax file for VEX.
+Houdini comes with a syntax file for VEX.
 
     $HFS/houdini/public/syntax/vfl.vim
