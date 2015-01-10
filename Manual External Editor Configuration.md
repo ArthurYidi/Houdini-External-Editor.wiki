@@ -26,32 +26,62 @@ Sublime
     subl -w
     "/Applications/Sublime Text 3.app/Contents/SharedSupport/bin/subl" -w
     "/Applications/Sublime Text.app/Contents/SharedSupport/bin/subl" -w
+    "C:\Program Files\Sublime Text 3\sublime_text.exe" -w
+    "C:\Program Files\Sublime Text 2\sublime_text.exe" -w
 
-MacVim
-
-    mvim -f
-    /Applications/MacVim.app/Contents/MacOS/Vim -gfn
-
-gvim
+Vim
 
     gvim -f
+    mvim -f
+    "/Applications/MacVim.app/Contents/MacOS/Vim" -gfn
+    C:\Program Files (x86)\Vim\vim74\gvim.exe -fn
+
+BBEdit
+
+    "/Applications/BBEdit.app/Contents/Helpers/bbedit_tool" -w
+
+Notepad++
+
+    "C:\Program Files (x86)\Notepad++\notepad++.exe" -nosession -notabbar
+
+Kate
+
+    kate -u
+
+KWrite
+
+    kwrite
 
 TextMate
 
-    /Applications/TextMate.app/Contents/Resources/mate -w
+    "/Applications/TextMate.app/Contents/Resources/mate" -w
+
+Atom
+
+    "/Applications/Atom.app/Contents/MacOS/Atom" -fw
 
 Emacs
 
-    /Applications/Emacs.app/Contents/MacOS/Emacs
+    emacs
+    "/Applications/Emacs.app/Contents/MacOS/Emacs"
+
+UltraEdit
+
+    C:\Program Files (x86)\IDM Computer Solutions\UltraEdit\Uedit32.exe
 
 TextWrangler
 
-    /Applications/TextWrangler.app/Contents/Helpers/edit -w
+    "/Applications/TextWrangler.app/Contents/Helpers/edit" -w
+
+PyCharm
+
+    "/Applications/PyCharm.app/Contents/MacOS/pycharm"
 
 Xcode
 
-    /Applications/Xcode.app/Contents/MacOS/Xcode
+    "/Applications/Xcode.app/Contents/MacOS/Xcode"
 
 __Note:__ If manually editing `houdini.env` make sure to quote the value.
 
     VISUAL = ""/Applications/Sublime Text 3.app/Contents/SharedSupport/bin/subl" -w"
+
