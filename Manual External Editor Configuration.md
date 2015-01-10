@@ -34,7 +34,7 @@ Vim
     gvim -f
     mvim -f
     "/Applications/MacVim.app/Contents/MacOS/Vim" -gfn
-    C:\Program Files (x86)\Vim\vim74\gvim.exe -fn
+    "C:\Program Files (x86)\Vim\vim74\gvim.exe" -fn
 
 TextWrangler
 
@@ -71,7 +71,7 @@ Emacs
 
 UltraEdit
 
-    C:\Program Files (x86)\IDM Computer Solutions\UltraEdit\Uedit32.exe
+    "C:\Program Files (x86)\IDM Computer Solutions\UltraEdit\Uedit32.exe"
 
 
 PyCharm
