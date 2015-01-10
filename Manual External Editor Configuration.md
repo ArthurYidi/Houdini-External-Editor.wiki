@@ -21,6 +21,10 @@ using system default configuration.
 In `Edit > Configure External Editor` choose `Other` or `Edit Current Setting`.
 Then using the following examples to setup your editor.
 
+__Note:__ If manually editing `houdini.env` make sure to quote the value.
+
+    VISUAL = ""/Applications/Sublime Text 3.app/Contents/SharedSupport/bin/subl" -w"
+
 Sublime
 
     subl -w
@@ -81,8 +85,4 @@ PyCharm
 Xcode
 
     "/Applications/Xcode.app/Contents/MacOS/Xcode"
-
-__Note:__ If manually editing `houdini.env` make sure to quote the value.
-
-    VISUAL = ""/Applications/Sublime Text 3.app/Contents/SharedSupport/bin/subl" -w"
 
