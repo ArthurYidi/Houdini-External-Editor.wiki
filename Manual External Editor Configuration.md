@@ -36,9 +36,17 @@ Vim
     "/Applications/MacVim.app/Contents/MacOS/Vim" -gfn
     C:\Program Files (x86)\Vim\vim74\gvim.exe -fn
 
+TextWrangler
+
+    "/Applications/TextWrangler.app/Contents/Helpers/edit" -w
+
 BBEdit
 
     "/Applications/BBEdit.app/Contents/Helpers/bbedit_tool" -w
+
+TextMate
+
+    "/Applications/TextMate.app/Contents/Resources/mate" -w
 
 Notepad++
 
@@ -51,10 +59,6 @@ Kate
 KWrite
 
     kwrite
-
-TextMate
-
-    "/Applications/TextMate.app/Contents/Resources/mate" -w
 
 Atom
 
@@ -69,9 +73,6 @@ UltraEdit
 
     C:\Program Files (x86)\IDM Computer Solutions\UltraEdit\Uedit32.exe
 
-TextWrangler
-
-    "/Applications/TextWrangler.app/Contents/Helpers/edit" -w
 
 PyCharm
 
