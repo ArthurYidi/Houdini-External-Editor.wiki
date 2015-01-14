@@ -35,8 +35,8 @@ Sublime
 
 Vim
 
-    gvim -f
-    mvim -f
+    gvim -fn
+    mvim -fn
     "/Applications/MacVim.app/Contents/MacOS/Vim" -gfn
     "C:\Program Files (x86)\Vim\vim74\gvim.exe" -fn
 
